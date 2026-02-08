@@ -1,9 +1,9 @@
 ## Hi, I'm Yasmeen ✨
 
-🧑‍💻Computer science student
-🧠 Strong focus on Data Structures & Algorithms
-🎯 Creating real-world projects with modern web technologies
-📫 Reach me at: yasmeenyss461@gmail.com
+🧑‍💻Computer science student  
+🧠 Strong focus on Data Structures & Algorithms  
+🎯 Creating real-world projects with modern web technologies  
+📫 Reach me at: yasmeenyss461@gmail.com  
 
 
 
